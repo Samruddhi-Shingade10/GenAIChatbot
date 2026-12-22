@@ -29,7 +29,7 @@ llm=ChatGroq(
     temperature=0.0)
 
 # Input box:
-user_prompt=st.text_input("Ask Chatbot....")
+user_prompt=st.chat_input("Ask Chatbot....")
 
 if user_prompt:
     st.chat_message("user").markdown(user_prompt)
